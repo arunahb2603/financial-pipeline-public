@@ -1,3 +1,6 @@
-If you need all the scripts, I have them in my private repo.
-Send me repo collab request with your github username or Email address, I'll send you collab invite to my private repo.
+I created this public repo only to showcase and add few core scripts for my portfolio. It's only a part of my entire POC project that is uploaded in another repo and is kept private.
+
+If you need all the scripts of "Financial Payment ETL pipeline" project, I have them in my private repo.
+
+Comment on the LinkedIn post or DM me on LinkedIn your GitHub username or Email address, I'll send you collab invite to my private repo.
 You can access all the scripts and add commits if needed :)
